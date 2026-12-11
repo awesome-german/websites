@@ -449,6 +449,7 @@ Prepare for official German language proficiency exams with these specialized re
 - [CEFR Levels Explained](https://www.coe.int/en/web/common-european-framework-reference-languages) - Understanding the Common European Framework of Reference.
 - [Exam Preparation Books](https://www.klett-sprachen.de/) - Klett publishing house with comprehensive exam prep materials.
 - [Hueber Exam Training](https://shop.hueber.de/) - Specialized exam preparation books and materials.
+- [Lingviko](https://www.lingviko.com/) - AI exam prep for Goethe, telc and ÖSD, A1 to B2, with free online B1 Modelltests; full practice is paid.
 
 ## Cultural Resources
 
