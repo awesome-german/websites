@@ -54,6 +54,7 @@ Comprehensive platforms offering structured learning paths from beginner to adva
 - [Rocket Languages German](https://www.rocketlanguages.com/german) - Interactive audio lessons with speech recognition and cultural lessons. Lifetime access with one-time purchase.
 - [Mondly](https://www.mondly.com/) - AR/VR language learning experiences with chatbot practice and daily lessons.
 - [Memrise](https://www.memrise.com/) - Community-driven platform with native speaker videos and spaced repetition system for vocabulary retention.
+- [SpeakBernard](https://speakbernard.com/) - Free language learning platform with AI speaking practice for conversations, job interviews and official exams. Also trains pronunciation, grammar and vocabulary, and offers a free level test with a certificate. Premium plans available.
 
 ### Specialized Online Courses
 
