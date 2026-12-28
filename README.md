@@ -259,6 +259,7 @@ Develop reading skills with graded readers, news, literature, and online publica
 - [André Klein's German Stories](https://learnoutlive.com/) - Graded readers at various levels with comprehension questions.
 - [Deutsch Perfekt](https://www.deutsch-perfekt.com/) - Monthly magazine specifically for German learners with articles at different difficulty levels.
 - [Vitamin de](https://www.vitaminde.de/) - Magazine for young German learners with cultural content.
+- [Beeblio](https://beebl.io/) - Reader for German learners that generates stories, dialogues, and articles matched to your vocabulary level, with tap-for-meaning and audio, spaced repetition for saved words, and a tool to grade or simplify pasted text. Free with daily limits; paid Plus. iOS and Android.
 
 ### Online Publications and Blogs
 
