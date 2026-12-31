@@ -449,6 +449,7 @@ Prepare for official German language proficiency exams with these specialized re
 - [CEFR Levels Explained](https://www.coe.int/en/web/common-european-framework-reference-languages) - Understanding the Common European Framework of Reference.
 - [Exam Preparation Books](https://www.klett-sprachen.de/) - Klett publishing house with comprehensive exam prep materials.
 - [Hueber Exam Training](https://shop.hueber.de/) - Specialized exam preparation books and materials.
+- [B1.coach](https://b1.coach/) - Practice tests for learners taking the DTZ (A2-B1), the language exam of the German integration course; listening and reading are free, AI feedback on speaking and writing is paid after four free exercises.
 
 ## Cultural Resources
 
